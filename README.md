@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/YashRaj-007256/DSA_PRACTICE/tree/master/0682-baseball-game) |
 | [0706-design-hashmap](https://github.com/YashRaj-007256/DSA_PRACTICE/tree/master/0706-design-hashmap) |
 | [0713-subarray-product-less-than-k](https://github.com/YashRaj-007256/DSA_PRACTICE/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/YashRaj-007256/DSA_PRACTICE/tree/master/0724-find-pivot-index) |
 | [1019-next-greater-node-in-linked-list](https://github.com/YashRaj-007256/DSA_PRACTICE/tree/master/1019-next-greater-node-in-linked-list) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/YashRaj-007256/DSA_PRACTICE/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/YashRaj-007256/DSA_PRACTICE/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/YashRaj-007256/DSA_PRACTICE/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/YashRaj-007256/DSA_PRACTICE/tree/master/0724-find-pivot-index) |
 | [3904-smallest-stable-index-ii](https://github.com/YashRaj-007256/DSA_PRACTICE/tree/master/3904-smallest-stable-index-ii) |
 ## Geometry
 |  |
